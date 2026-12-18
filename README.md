@@ -1,5 +1,1 @@
-## Visit rigel-star.github.io to know more about me.
-
-- 🔭 I’m a graduate.
-- I love programming in C.
-- I love programming in Rust.
+I am gonna leave now. programming, the thing i loved the most, doesn't excite me anymore. mind you, it's not because of the rise of AI
